@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GerenciadorDeTarefas", "GerenciadorDeTarefas\GerenciadorDeTarefas.csproj", "{2ECBF570-C07F-4FE2-82C4-DC230BFA45BE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TarefasTest", "Tarefas Test\TarefasTest.csproj", "{F969044B-C87C-4754-855F-165B898FA607}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2ECBF570-C07F-4FE2-82C4-DC230BFA45BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2ECBF570-C07F-4FE2-82C4-DC230BFA45BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2ECBF570-C07F-4FE2-82C4-DC230BFA45BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2ECBF570-C07F-4FE2-82C4-DC230BFA45BE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F969044B-C87C-4754-855F-165B898FA607}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F969044B-C87C-4754-855F-165B898FA607}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F969044B-C87C-4754-855F-165B898FA607}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F969044B-C87C-4754-855F-165B898FA607}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0EED758D-5221-4570-93B0-E76BB4A27562}
+	EndGlobalSection
+EndGlobal
